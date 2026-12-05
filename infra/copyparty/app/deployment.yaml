@@ -30,7 +30,7 @@ spec:
         fsGroup: 1000
       containers:
         - name: copyparty
-          image: ghcr.io/9001/copyparty-ac:1.20.20@sha256:174925f4aa4da8ce2241f5ea3ba63d026844d76cafe4a5d6e284a0306fb202ed
+          image: ghcr.io/9001/copyparty-ac:1.20.29@sha256:3cc53208941692a1b88a32f2b3e2e49923648ea1212a95fa7a4c68a9fdd1d08c
           ports:
             - name: http
               containerPort: 3923
